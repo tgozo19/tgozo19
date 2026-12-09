@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Laravel CodeGen Version](https://img.shields.io/packagist/v/tgozo/laravel-codegen?style=flat-square&label=laravel-codegen&color=0E7490)](https://packagist.org/packages/tgozo/laravel-codegen)
+[![Laravel CodeGen](https://img.shields.io/packagist/v/tgozo/laravel-codegen?style=flat-square&label=Creator%20of%20Laravel%20CodeGen&color=0E7490)](https://github.com/tgozo19/laravel-codegen)
 [![Packagist Downloads](https://img.shields.io/packagist/dt/tgozo/laravel-codegen?style=flat-square&color=059669)](https://packagist.org/packages/tgozo/laravel-codegen)
 [![GitHub Stars](https://img.shields.io/github/stars/tgozo19/laravel-codegen?style=flat-square&color=F59E0B)](https://github.com/tgozo19/laravel-codegen)
 
@@ -20,66 +20,20 @@
 
 ---
 
-## 👨‍💻 Who I Am
+## 👨‍💻 About Me
 
-I'm a **Senior Software Engineer** and product builder with **7+ years of experience** architecting, shipping, and scaling mission-critical software — spanning enterprise ERPs, offline-first mobile POS platforms, dynamic marketplaces, native computer-vision modules, WhatsApp automation bots, applied Machine Learning systems, and open-source developer tools.
+I'm a **Senior Software Engineer** with **7+ years of experience** turning complex problems into fast, reliable, and thoughtfully engineered software. I love designing clean architectures, building developer tools, shipping cross-platform mobile and web experiences, and exploring applied AI and Machine Learning.
 
-- 🎓 **BTech (Hons) in Software Engineering** — Harare Institute of Technology (HIT)
-- 🚀 **Creator & Maintainer** of [**Laravel CodeGen**](https://github.com/tgozo19/laravel-codegen), **FairBid**, **Vendrix**, **DriverLink**, and **Volture**
-- 🏗️ **Polyglot Engineer** across **PHP (Laravel/Livewire)**, **TypeScript/JavaScript (Node.js, Next.js, React Native)**, **.NET (C# / ASP.NET Core)**, **Python (FastAPI/Django, ML & Scientific Computing)**, and **Java (Spring Boot)**
-- 🛡️ **Quality & Cloud Craft:** Test-Driven Development (PestPHP, Jest, Pytest, xUnit, JUnit), high-volume PostgreSQL/SQL Server/MySQL optimization, AWS & Docker CI/CD, JWT refresh rotation, OAuth 2.0, RBAC, and PII-safe observability
-- 🎥 **Tech Content Creator** at [**Tech With Taku**](https://www.youtube.com/@techwithtaku) — sharing engineering walkthroughs & developer tooling *(still an award-winning bathroom singer on the side 😄)*
-
----
-
-## 🌟 Flagship Open-Source Project — Laravel CodeGen
-
-> **"Stop writing boilerplate code. Start building features."**
-
-[**`tgozo/laravel-codegen`**](https://github.com/tgozo19/laravel-codegen) is a production-grade interactive code generation suite published on Packagist that accelerates Laravel delivery by 10x while enforcing clean architecture:
-
-```bash
-composer require tgozo/laravel-codegen --dev
-php artisan codegen:wizard
-```
-
-- **Interactive CLI Wizard:** Scaffolds pre-populated Migrations, Eloquent Models (with Relationships), Controllers, Routes, Views, Factories & Seeders
-- **Modern Frontend Templates:** Supports **Inertia.js Vue 3**, **Inertia.js React (TSX)**, **Livewire**, **Blade**, and generated **TypeScript definitions**
-- **Clean Architecture:** Built-in **Domain-Driven Design** (`--domain`), **Repository Pattern** (`--repository`), Form Requests, PHP 8.1+ Backed Enums & Domain Events
-- **OpenAPI 3.0 & Reverse Engineering:** Generates `openapi.json` specs (`codegen:openapi`), reverse-engineers existing databases (`codegen:reverse-engineer`), supports safe rollbacks (`codegen:clean`), and ships **PestPHP test suites** out of the box
+- 🚀 **Creator of [Laravel CodeGen](https://github.com/tgozo19/laravel-codegen)** — an open-source Laravel code generation suite on Packagist built to eliminate boilerplate and accelerate clean development
+- 🎓 **BTech (Hons) in Software Engineering** — Harare Institute of Technology
+- 🧠 **Polyglot Builder** comfortable across backend, mobile, cloud, databases, and applied ML/AI
+- 🛡️ **Engineering Craft** rooted in Test-Driven Development (TDD), clean API design, security-first thinking, and scalable cloud deployments
+- 🎥 **Content Creator** at [**Tech With Taku**](https://www.youtube.com/@techwithtaku) — making tech videos for fun
+- 🎤 Award-winning bathroom singer 😄
 
 ---
 
-## 🚀 Products I Created & Open-Source Highlights
-
-| Project | Role | Stack | What It Does |
-| :--- | :--- | :--- | :--- |
-| [**Laravel CodeGen**](https://github.com/tgozo19/laravel-codegen) | Creator & Maintainer | `PHP 8.1+` `Laravel` `CLI` `PestPHP` | Production-grade interactive scaffolding suite with DDD, Vue/React/Livewire, OpenAPI 3.0 & DB reverse engineering |
-| **FairBid** | Creator & Architect | `React Native` `Laravel` `PostgreSQL` | Real-time dynamic-bidding ride-hailing marketplace with live GPS tracking, route optimization & in-app chat |
-| **Vendrix** | Creator & Architect | `React Native` `REST APIs` `POS` | Mobile retail management suite for real-time inventory control, fast POS checkout, expense & profitability analytics |
-| **DriverLink** | Creator & Architect | `React Native` `Backend APIs` `FCM/APNs` | Mobility marketplace connecting vetted drivers with vehicle owners for onboarding & transparent fleet utilization |
-| **Volture** | Creator & Engineer | `PHP` `WhatsApp API` `Prepaid Wallet` | Live multi-service WhatsApp chatbot (`+263 71 793 6502`) combining direct landlord-tenant housing & driving services |
-| [**React Native OpenALPR**](https://github.com/tgozo19/react-native-openalpr) | Open Source | `C++` `Java` `Obj-C` `React Native` | Native camera license plate recognition module (`tgozo-number-plate-scanner`) for iOS & Android |
-| [**Custom PHP MVC Framework**](https://github.com/tgozo19/Php-MVC-Framework) | Open Source | `Pure PHP` `Docker` `Composer` | Minimalistic MVC framework built from scratch with custom HTTP routing, migrations runner & `.env` support |
-| [**RN AWS Amplify Auth**](https://github.com/tgozo19/React-Native-Authentication-with-AWS) | Open Source | `TypeScript` `React Native` `AWS` | Mobile authentication flow with AWS Amplify & email security-token verification |
-| [**AgricChatbot**](https://github.com/tgozo19/AgricChatbot) · [**Grade Predictor**](https://github.com/tgozo19/Grade-Predictor) | Open Source | `Python` `R` `Applied ML` | Python AgriTech advisory chatbot & academic grade prediction ML modeling |
-| [**Sudoku GUI Solver**](https://github.com/tgozo19/Sudoku-GUI-Solver) · [**Socket Chat**](https://github.com/tgozo19/Python-Socket-Chat-App) | Open Source | `Python` `Algorithms` `TCP Sockets` | Visual backtracking Sudoku solver & low-level TCP client-server socket chat |
-
----
-
-## 🏢 Enterprise, Smart-City & Industry Systems
-
-- **Instipark** *(Lead Developer)* — Digital urban parking platform deployed across Mutare, Kwekwe, Chinhoyi, Bindura & Karoi (motorist app, WhatsApp payment bot, enforcement tools, cloud analytics)
-- **MobiCol** *(Lead Developer)* — Offline-first handheld POS revenue collection platform with automatic cloud sync & live executive dashboard
-- **National Billboard Management System** *(Lead Developer)* — Centralized national outdoor advertising registration, permit renewals & revenue compliance platform
-- **ProCom ERP — Hwange Property Company** *(Core Contributor · Lead for **School Management** & **Colliery Motors**)* — 12-department integrated enterprise suite
-- **LADS ERP** *(Core Contributor)* — Standardized multi-tenant municipal ERP deployed across **51+ of Zimbabwe's 92 Local Authorities**
-- **Ndarama ERP — Harare Institute of Technology** *(Core Contributor)* — Institutional ERP deployed in production at HIT
-- **Industry & Commercial Systems:** **Musiyamwa POS**, **Tach Healthcare**, **Clinics Management**, **CareSync EVV & [Haussier](https://haussier.vercel.app)**, **CSMS (Contactless School Management System)**, **EARO Survey & Research System**, and **Restaurant Management System**
-
----
-
-## 🛠️ Technology Stack
+## 🛠️ Technologies & Tools I Enjoy Working With
 
 **Backend & Enterprise**
 <br/>
@@ -120,6 +74,6 @@ php artisan codegen:wizard
 
 ## 🤝 Let's Connect
 
-Open to **Senior Software Engineer**, **Full-Stack**, **Backend (.NET / Java / Python / Laravel / Node.js)**, **Mobile (React Native)**, and **Systems Architecture** roles & collaborations.
+Always happy to talk architecture, open source, developer tooling, or exciting engineering challenges.
 
-📫 **Email:** [thetakudzwagozo@gmail.com](mailto:thetakudzwagozo@gmail.com) · 💼 **LinkedIn:** [linkedin.com/in/tgozo19](https://www.linkedin.com/in/tgozo19/) · 🎥 **YouTube:** [Tech With Taku](https://www.youtube.com/@techwithtaku)
+📫 [thetakudzwagozo@gmail.com](mailto:thetakudzwagozo@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/tgozo19/) · 🎥 [Tech With Taku](https://www.youtube.com/@techwithtaku)
