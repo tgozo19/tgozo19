@@ -9,6 +9,7 @@
 [![X / Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/t_gozo19)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/t.gozo19/)
 [![Email](https://img.shields.io/badge/Email-0E7490?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thetakudzwagozo@gmail.com)
+[![Phone](https://img.shields.io/badge/%2B263788283304-059669?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+263788283304)
 
 <br/>
 
@@ -76,4 +77,4 @@ I'm a **Senior Software Engineer** with **7+ years of experience** turning compl
 
 Always happy to talk architecture, open source, developer tooling, or exciting engineering challenges.
 
-📫 [thetakudzwagozo@gmail.com](mailto:thetakudzwagozo@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/tgozo19/) · 🎥 [Tech With Taku](https://www.youtube.com/@techwithtaku)
+📫 [thetakudzwagozo@gmail.com](mailto:thetakudzwagozo@gmail.com) · 📞 [+263788283304](tel:+263788283304) · 💼 [LinkedIn](https://www.linkedin.com/in/tgozo19/) · 🎥 [Tech With Taku](https://www.youtube.com/@techwithtaku)
